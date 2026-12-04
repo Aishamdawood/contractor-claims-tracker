@@ -1,0 +1,7 @@
+claim_id,contractor,week_raised,value_musd,basis,week_closed
+CL-001,Contractor B,22,1.68,disruption,
+CL-002,Contractor C,20,0.92,delay,
+CL-003,Contractor C,22,1.25,delay,
+CL-004,Contractor C,25,2.36,disruption,
+CL-005,Contractor C,27,1.11,disruption,
+CL-006,Contractor C,29,1.35,delay,
